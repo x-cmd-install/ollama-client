@@ -32,7 +32,7 @@ Total: **398,180** lines of code across **1980** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `0.15.1-rc.2` (2026-11-10)
+- **Latest**: `0.15.1-rc.3` (2026-11-10)
 - **Last commit**: 2026-11-10
 - **Assets in release**: 11
 
@@ -42,18 +42,18 @@ Total: **398,180** lines of code across **1980** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 459 · **Open PRs**: 2 · **Closed issues**: 39 · **Open issues**: 4 · **Commits**: 1465
+- **Releases**: 64 · **Merged PRs**: 460 · **Open PRs**: 2 · **Closed issues**: 39 · **Open issues**: 4 · **Commits**: 1465
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 5 | 33 | 2 | 1 | 2 | 10 |
-| last60d | 2026-10-01 | 9 | 98 | 2 | 7 | 2 | 76 |
-| 90d | 2026-09-01 | 12 | 182 | 2 | 14 | 2 | 151 |
-| last180d | 2026-06-03 | 35 | 393 | 2 | 20 | 3 | 690 |
-| 360d | 2025-12-05 | 43 | 432 | 2 | 32 | 3 | 1022 |
-| last720d | 2024-12-10 | 63 | 459 | 2 | 39 | 4 | 1465 |
+| 30d | 2026-11-01 | 6 | 34 | 2 | 1 | 2 | 10 |
+| last60d | 2026-10-02 | 10 | 99 | 2 | 7 | 2 | 76 |
+| 90d | 2026-09-02 | 13 | 171 | 2 | 14 | 2 | 151 |
+| last180d | 2026-06-04 | 36 | 394 | 2 | 20 | 3 | 690 |
+| 360d | 2025-12-06 | 44 | 433 | 2 | 32 | 3 | 1022 |
+| last720d | 2024-12-11 | 64 | 460 | 2 | 39 | 4 | 1465 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for ollama-client lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:40:28Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:50:23Z._
