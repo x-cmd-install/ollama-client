@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 23861210,
       "digest": "sha256:7258e382bd9cc12bc883abe5503e13a8f9ccf45378113415edd6ece14bb4259d",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-02T17:33:11Z",
       "updated_at": "2026-12-02T17:33:15Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.1/ollama-client-0.15.1-chrome.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 24593210,
       "digest": "sha256:db2ebdb292b6f06b44c55788f00cfe8929b285131cd079c5740f7e89ffa66116",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-02T17:33:12Z",
       "updated_at": "2026-12-02T17:33:16Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.1/ollama-client-0.15.1-firefox.zip"
