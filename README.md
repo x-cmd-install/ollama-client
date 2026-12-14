@@ -48,12 +48,12 @@ Total: **301,031** lines of code across **1820** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 5 | 36 | 0 | 0 | 4 | 30 |
-| last60d | 2026-10-14 | 10 | 93 | 0 | 4 | 4 | 76 |
-| 90d | 2026-09-14 | 14 | 158 | 0 | 11 | 4 | 142 |
-| last180d | 2026-06-16 | 35 | 402 | 0 | 20 | 5 | 556 |
-| 360d | 2025-12-18 | 45 | 451 | 0 | 32 | 5 | 1031 |
-| last720d | 2024-12-23 | 66 | 481 | 0 | 39 | 6 | 1498 |
+| 30d | 2026-11-14 | 5 | 34 | 0 | 0 | 4 | 30 |
+| last60d | 2026-10-15 | 10 | 90 | 0 | 4 | 4 | 76 |
+| 90d | 2026-09-15 | 14 | 158 | 0 | 11 | 4 | 142 |
+| last180d | 2026-06-17 | 34 | 402 | 0 | 20 | 5 | 556 |
+| 360d | 2025-12-19 | 45 | 450 | 0 | 32 | 5 | 1031 |
+| last720d | 2024-12-24 | 66 | 481 | 0 | 39 | 6 | 1498 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for ollama-client lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:17:50Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:18:37Z._
