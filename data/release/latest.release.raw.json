@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 109053,
       "digest": "sha256:745c1f66cb1977bac1c4d1d847ff5d0d3a10ce5651167bef931ad8a27a358e7e",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-11T18:35:47Z",
       "updated_at": "2026-12-11T18:35:48Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 77,
       "digest": "sha256:3428b3d316667dca2de1514ccd28bee3080c64e73d6f04bd7bd3e37b7c21eaf1",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-11T18:35:47Z",
       "updated_at": "2026-12-11T18:35:48Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.tar.gz.sha256"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 24656970,
       "digest": "sha256:6682029af0fa0dc74abb2390a8a0012a0fdffbb1538e5bc6dc1e257357b43fbf",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-11T18:35:47Z",
       "updated_at": "2026-12-11T18:35:49Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/ollama-client-0.15.2-firefox.zip"
