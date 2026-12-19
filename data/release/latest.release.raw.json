@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 109053,
       "digest": "sha256:745c1f66cb1977bac1c4d1d847ff5d0d3a10ce5651167bef931ad8a27a358e7e",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-11T18:35:47Z",
       "updated_at": "2026-12-11T18:35:48Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 113856,
       "digest": "sha256:c5a4cd98856ed1a9a571a2057b86a85cdd27a63a1a1f044b6006b2653fa947ce",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-11T18:35:48Z",
       "updated_at": "2026-12-11T18:35:48Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5173026,
       "digest": "sha256:f24c1a9cdd21994e1678da058204e655f5294d5568b4e83c325a9edcca688e53",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-11T18:35:47Z",
       "updated_at": "2026-12-11T18:35:48Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/ollama-client-0.15.2-sources.zip"
