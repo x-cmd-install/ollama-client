@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/478672902",
-  "assets_url": "https://api.github.com/repos/Shishir435/ollama-client/releases/478672902/assets",
-  "upload_url": "https://uploads.github.com/repos/Shishir435/ollama-client/releases/478672902/assets{?name,label}",
-  "html_url": "https://github.com/Shishir435/ollama-client/releases/tag/0.15.2",
-  "id": 478672902,
+  "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/491896578",
+  "assets_url": "https://api.github.com/repos/Shishir435/ollama-client/releases/491896578/assets",
+  "upload_url": "https://uploads.github.com/repos/Shishir435/ollama-client/releases/491896578/assets{?name,label}",
+  "html_url": "https://github.com/Shishir435/ollama-client/releases/tag/0.15.4",
+  "id": 491896578,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,21 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOOtkEAs4ch_gG",
-  "tag_name": "0.15.2",
-  "target_commitish": "preview",
-  "name": "0.15.2",
+  "node_id": "RE_kwDOOtkEAs4dUb8C",
+  "tag_name": "0.15.4",
+  "target_commitish": "e90020b412867c8a1e410f6a4bb6a6a93329b8be",
+  "name": "0.15.4",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-11T18:27:59Z",
-  "updated_at": "2026-12-11T18:35:50Z",
-  "published_at": "2026-12-11T18:35:50Z",
+  "created_at": "2026-12-21T21:32:40Z",
+  "updated_at": "2026-12-21T21:39:27Z",
+  "published_at": "2026-12-21T21:39:27Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/866703897",
-      "id": 866703897,
-      "node_id": "RA_kwDOOtkEAs4zqNoZ",
+      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/918015118",
+      "id": 918015118,
+      "node_id": "RA_kwDOOtkEAs42t8yO",
       "name": "olc.ps1",
       "label": "",
       "uploader": {
@@ -68,14 +68,14 @@
       "size": 2902,
       "digest": "sha256:4b1bcd507c6775bd6e30b10363041b27c8fd2761c4e402f540121a9a49c6da39",
       "download_count": 0,
-      "created_at": "2026-12-11T18:35:49Z",
-      "updated_at": "2026-12-11T18:35:49Z",
-      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.ps1"
+      "created_at": "2026-12-21T21:39:25Z",
+      "updated_at": "2026-12-21T21:39:26Z",
+      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.ps1"
     },
     {
-      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/866703912",
-      "id": 866703912,
-      "node_id": "RA_kwDOOtkEAs4zqNoo",
+      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/918015143",
+      "id": 918015143,
+      "node_id": "RA_kwDOOtkEAs42t8yn",
       "name": "olc.ps1.sha256",
       "label": "",
       "uploader": {
@@ -103,15 +103,15 @@
       "state": "uploaded",
       "size": 74,
       "digest": "sha256:b190729f58acf7fe706e62b4ffe6d0c72c691c33b9f0e6312d66bb2d4f74260e",
-      "download_count": 1,
-      "created_at": "2026-12-11T18:35:49Z",
-      "updated_at": "2026-12-11T18:35:49Z",
-      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.ps1.sha256"
+      "download_count": 0,
+      "created_at": "2026-12-21T21:39:26Z",
+      "updated_at": "2026-12-21T21:39:26Z",
+      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.ps1.sha256"
     },
     {
-      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/866703871",
-      "id": 866703871,
-      "node_id": "RA_kwDOOtkEAs4zqNn_",
+      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/918015086",
+      "id": 918015086,
+      "node_id": "RA_kwDOOtkEAs42t8xu",
       "name": "olc.sh",
       "label": "",
       "uploader": {
@@ -140,14 +140,14 @@
       "size": 2539,
       "digest": "sha256:c86eab57918f728608e3b3563f5f7816b956cc63bb0c69b6fe5bb2646e1107c5",
       "download_count": 0,
-      "created_at": "2026-12-11T18:35:48Z",
-      "updated_at": "2026-12-11T18:35:49Z",
-      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.sh"
+      "created_at": "2026-12-21T21:39:25Z",
+      "updated_at": "2026-12-21T21:39:25Z",
+      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.sh"
     },
     {
-      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/866703898",
-      "id": 866703898,
-      "node_id": "RA_kwDOOtkEAs4zqNoa",
+      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/918015109",
+      "id": 918015109,
+      "node_id": "RA_kwDOOtkEAs42t8yF",
       "name": "olc.sh.sha256",
       "label": "",
       "uploader": {
@@ -176,14 +176,14 @@
       "size": 73,
       "digest": "sha256:992ca2f93d24f55d49f4dfb1efcffab132cc3f8e0f97dfd47102bdc389aefcf3",
       "download_count": 0,
-      "created_at": "2026-12-11T18:35:49Z",
-      "updated_at": "2026-12-11T18:35:49Z",
-      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.sh.sha256"
+      "created_at": "2026-12-21T21:39:25Z",
+      "updated_at": "2026-12-21T21:39:25Z",
+      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.sh.sha256"
     },
     {
-      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/866703780",
-      "id": 866703780,
-      "node_id": "RA_kwDOOtkEAs4zqNmk",
+      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/918014975",
+      "id": 918014975,
+      "node_id": "RA_kwDOOtkEAs42t8v_",
       "name": "olc.tar.gz",
       "label": "",
       "uploader": {
@@ -209,17 +209,17 @@
       },
       "content_type": "application/x-gtar",
       "state": "uploaded",
-      "size": 109053,
-      "digest": "sha256:745c1f66cb1977bac1c4d1d847ff5d0d3a10ce5651167bef931ad8a27a358e7e",
-      "download_count": 4,
-      "created_at": "2026-12-11T18:35:47Z",
-      "updated_at": "2026-12-11T18:35:48Z",
-      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.tar.gz"
+      "size": 108787,
+      "digest": "sha256:40eab09d378f5f16cf938fdfbd46e98b5af2d4e285c917bd3f7c08e712ad95ef",
+      "download_count": 1,
+      "created_at": "2026-12-21T21:39:23Z",
+      "updated_at": "2026-12-21T21:39:24Z",
+      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/866703779",
-      "id": 866703779,
-      "node_id": "RA_kwDOOtkEAs4zqNmj",
+      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/918014976",
+      "id": 918014976,
+      "node_id": "RA_kwDOOtkEAs42t8wA",
       "name": "olc.tar.gz.sha256",
       "label": "",
       "uploader": {
@@ -246,16 +246,16 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 77,
-      "digest": "sha256:3428b3d316667dca2de1514ccd28bee3080c64e73d6f04bd7bd3e37b7c21eaf1",
-      "download_count": 4,
-      "created_at": "2026-12-11T18:35:47Z",
-      "updated_at": "2026-12-11T18:35:48Z",
-      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.tar.gz.sha256"
+      "digest": "sha256:c7c6455ea11c45c3c0f69aad2d1e4556406560b540f089ff9d683d59bc85cffa",
+      "download_count": 1,
+      "created_at": "2026-12-21T21:39:23Z",
+      "updated_at": "2026-12-21T21:39:24Z",
+      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.tar.gz.sha256"
     },
     {
-      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/866703846",
-      "id": 866703846,
-      "node_id": "RA_kwDOOtkEAs4zqNnm",
+      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/918015050",
+      "id": 918015050,
+      "node_id": "RA_kwDOOtkEAs42t8xK",
       "name": "olc.zip",
       "label": "",
       "uploader": {
@@ -281,17 +281,17 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 113856,
-      "digest": "sha256:c5a4cd98856ed1a9a571a2057b86a85cdd27a63a1a1f044b6006b2653fa947ce",
-      "download_count": 3,
-      "created_at": "2026-12-11T18:35:48Z",
-      "updated_at": "2026-12-11T18:35:48Z",
-      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.zip"
+      "size": 113500,
+      "digest": "sha256:04fdc510ca5d396c4c294ead0a7d80c64e3d8ce0973d7004ab837058507d367e",
+      "download_count": 1,
+      "created_at": "2026-12-21T21:39:24Z",
+      "updated_at": "2026-12-21T21:39:25Z",
+      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.zip"
     },
     {
-      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/866703850",
-      "id": 866703850,
-      "node_id": "RA_kwDOOtkEAs4zqNnq",
+      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/918015057",
+      "id": 918015057,
+      "node_id": "RA_kwDOOtkEAs42t8xR",
       "name": "olc.zip.sha256",
       "label": "",
       "uploader": {
@@ -318,17 +318,17 @@
       "content_type": "application/octet-stream",
       "state": "uploaded",
       "size": 74,
-      "digest": "sha256:c382dafadac70b17743a38a4d29c512014d1347d0f8386f4dae9f1d7a02e8bd2",
+      "digest": "sha256:0a14e65bf37613666d7c2332270a1e61b63ea02ee6e36368539c7112f00485e3",
       "download_count": 1,
-      "created_at": "2026-12-11T18:35:48Z",
-      "updated_at": "2026-12-11T18:35:48Z",
-      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/olc.zip.sha256"
+      "created_at": "2026-12-21T21:39:24Z",
+      "updated_at": "2026-12-21T21:39:25Z",
+      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.zip.sha256"
     },
     {
-      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/866703783",
-      "id": 866703783,
-      "node_id": "RA_kwDOOtkEAs4zqNmn",
-      "name": "ollama-client-0.15.2-chrome.zip",
+      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/918014982",
+      "id": 918014982,
+      "node_id": "RA_kwDOOtkEAs42t8wG",
+      "name": "ollama-client-0.15.4-chrome.zip",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -353,18 +353,18 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 23922313,
-      "digest": "sha256:829a7233d051d278345048e1352a595a597bfc2f52c03a27187b025c6a3bf06f",
-      "download_count": 4,
-      "created_at": "2026-12-11T18:35:47Z",
-      "updated_at": "2026-12-11T18:35:49Z",
-      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/ollama-client-0.15.2-chrome.zip"
+      "size": 23661258,
+      "digest": "sha256:ebb97c1453b4646eb2a4f58a33a910798a38929acfc88a927f9c71289d3653f5",
+      "download_count": 5,
+      "created_at": "2026-12-21T21:39:24Z",
+      "updated_at": "2026-12-21T21:39:25Z",
+      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.4/ollama-client-0.15.4-chrome.zip"
     },
     {
-      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/866703781",
-      "id": 866703781,
-      "node_id": "RA_kwDOOtkEAs4zqNml",
-      "name": "ollama-client-0.15.2-firefox.zip",
+      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/918014978",
+      "id": 918014978,
+      "node_id": "RA_kwDOOtkEAs42t8wC",
+      "name": "ollama-client-0.15.4-firefox.zip",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -389,18 +389,18 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 24656970,
-      "digest": "sha256:6682029af0fa0dc74abb2390a8a0012a0fdffbb1538e5bc6dc1e257357b43fbf",
-      "download_count": 4,
-      "created_at": "2026-12-11T18:35:47Z",
-      "updated_at": "2026-12-11T18:35:49Z",
-      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/ollama-client-0.15.2-firefox.zip"
+      "size": 24678821,
+      "digest": "sha256:a47bc775d5b5a90883dd52fe8fd70bc6002e4ca8df835b9a3ab110f6cddf66d7",
+      "download_count": 6,
+      "created_at": "2026-12-21T21:39:23Z",
+      "updated_at": "2026-12-21T21:39:26Z",
+      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.4/ollama-client-0.15.4-firefox.zip"
     },
     {
-      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/866703777",
-      "id": 866703777,
-      "node_id": "RA_kwDOOtkEAs4zqNmh",
-      "name": "ollama-client-0.15.2-sources.zip",
+      "url": "https://api.github.com/repos/Shishir435/ollama-client/releases/assets/918014977",
+      "id": 918014977,
+      "node_id": "RA_kwDOOtkEAs42t8wB",
+      "name": "ollama-client-0.15.4-sources.zip",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -425,16 +425,16 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 5173026,
-      "digest": "sha256:f24c1a9cdd21994e1678da058204e655f5294d5568b4e83c325a9edcca688e53",
-      "download_count": 4,
-      "created_at": "2026-12-11T18:35:47Z",
-      "updated_at": "2026-12-11T18:35:48Z",
-      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.2/ollama-client-0.15.2-sources.zip"
+      "size": 4295105,
+      "digest": "sha256:31ee22e0e418db28bc7d429a5184ff7788689ae1583d02a6c143aa102273f78b",
+      "download_count": 5,
+      "created_at": "2026-12-21T21:39:23Z",
+      "updated_at": "2026-12-21T21:39:24Z",
+      "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.15.4/ollama-client-0.15.4-sources.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/Shishir435/ollama-client/tarball/0.15.2",
-  "zipball_url": "https://api.github.com/repos/Shishir435/ollama-client/zipball/0.15.2",
-  "body": "## What's Changed\n* Prune agent guidance after ablation by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/561\n* Make Agent live suite manual only by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/563\n* Add Firefox sidebar and toolbar popup E2E coverage by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/564\n* Fix docs SEO, redirects, and discovery by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/565\n* Align docs canonicals and streamline docs CI by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/566\n* Fix review findings for release 0.15.2 by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/569\n* Release 0.15.2 into preview by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/568\n* Promote preview to main for release 0.15.2 by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/570\n* Align extension and CLI versions for release 0.15.2 by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/571\n* Keep chat provider selection and improve recovery by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/572\n* Promote preview to main for 0.15.2 by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/573\n\n\n**Full Changelog**: https://github.com/Shishir435/ollama-client/compare/0.15.1...0.15.2",
+  "tarball_url": "https://api.github.com/repos/Shishir435/ollama-client/tarball/0.15.4",
+  "zipball_url": "https://api.github.com/repos/Shishir435/ollama-client/zipball/0.15.4",
+  "body": "## What's Changed\n* Release 0.15.4 into preview: Microsoft Edge support by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/583\n* Promote preview to main for 0.15.4 by @Shishir435 in https://github.com/Shishir435/ollama-client/pull/584\n\n\n**Full Changelog**: https://github.com/Shishir435/ollama-client/compare/0.15.3...0.15.4",
   "mentions_count": 1
 }
