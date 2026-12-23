@@ -14,14 +14,14 @@ x install ollama-client
 
 ## Code insight
 
-Total: **314,355** lines of code across **1870** files in the top 5 languages.
+Total: **315,398** lines of code across **1873** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 203,637 | 17,328 | 20,411 | 1380 |
-| Tsx | 59,798 | 2,195 | 4,570 | 411 |
-| Json | 34,384 | 0 | 0 | 63 |
-| Yaml | 12,183 | 7 | 3,361 | 5 |
+| TypeScript | 204,353 | 17,184 | 20,484 | 1381 |
+| Tsx | 60,104 | 2,211 | 4,594 | 413 |
+| Json | 34,411 | 0 | 0 | 63 |
+| Yaml | 12,177 | 7 | 3,360 | 5 |
 | Css | 1,576 | 142 | 215 | 11 |
 
 ## Source
@@ -32,8 +32,8 @@ Total: **314,355** lines of code across **1870** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `0.15.4` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Latest**: `0.15.5` (2026-12-22)
+- **Last commit**: 2026-12-22
 - **Assets in release**: 11
 
 ## Popularity
@@ -42,34 +42,34 @@ Total: **314,355** lines of code across **1870** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 68 · **Merged PRs**: 489 · **Open PRs**: 1 · **Closed issues**: 43 · **Open issues**: 2 · **Commits**: 1526
+- **Releases**: 69 · **Merged PRs**: 494 · **Open PRs**: 1 · **Closed issues**: 43 · **Open issues**: 2 · **Commits**: 1529
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 7 | 39 | 1 | 3 | 1 | 37 |
-| last60d | 2026-10-23 | 11 | 89 | 1 | 5 | 1 | 71 |
-| 90d | 2026-09-23 | 14 | 143 | 1 | 12 | 1 | 132 |
-| last180d | 2026-06-25 | 35 | 387 | 1 | 23 | 2 | 515 |
-| 360d | 2025-12-27 | 47 | 458 | 1 | 35 | 2 | 1044 |
-| last720d | 2025-01-01 | 68 | 489 | 1 | 43 | 2 | 1526 |
+| 30d | 2026-11-23 | 8 | 42 | 1 | 3 | 1 | 40 |
+| last60d | 2026-10-24 | 12 | 90 | 1 | 4 | 1 | 74 |
+| 90d | 2026-09-24 | 15 | 147 | 1 | 11 | 1 | 135 |
+| last180d | 2026-06-26 | 36 | 392 | 1 | 23 | 2 | 518 |
+| 360d | 2025-12-28 | 48 | 463 | 1 | 35 | 2 | 1047 |
+| last720d | 2025-01-02 | 69 | 494 | 1 | 43 | 2 | 1529 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [olc.ps1](https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.ps1) | 2.8 KiB | `other` |
-| [olc.ps1.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.ps1.sha256) | 74 B | `other` |
-| [olc.sh](https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.sh) | 2.5 KiB | `other` |
-| [olc.sh.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.sh.sha256) | 73 B | `other` |
-| [olc.tar.gz](https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.tar.gz) | 106.2 KiB | `native/unknown` |
-| [olc.tar.gz.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.tar.gz.sha256) | 77 B | `other` |
-| [olc.zip](https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.zip) | 110.8 KiB | `other` |
-| [olc.zip.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.15.4/olc.zip.sha256) | 74 B | `other` |
-| [ollama-client-0.15.4-chrome.zip](https://github.com/Shishir435/ollama-client/releases/download/0.15.4/ollama-client-0.15.4-chrome.zip) | 22.6 MiB | `other` |
-| [ollama-client-0.15.4-firefox.zip](https://github.com/Shishir435/ollama-client/releases/download/0.15.4/ollama-client-0.15.4-firefox.zip) | 23.5 MiB | `other` |
-| [ollama-client-0.15.4-sources.zip](https://github.com/Shishir435/ollama-client/releases/download/0.15.4/ollama-client-0.15.4-sources.zip) | 4.1 MiB | `other` |
+| [olc.ps1](https://github.com/Shishir435/ollama-client/releases/download/0.15.5/olc.ps1) | 2.8 KiB | `other` |
+| [olc.ps1.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.15.5/olc.ps1.sha256) | 74 B | `other` |
+| [olc.sh](https://github.com/Shishir435/ollama-client/releases/download/0.15.5/olc.sh) | 2.5 KiB | `other` |
+| [olc.sh.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.15.5/olc.sh.sha256) | 73 B | `other` |
+| [olc.tar.gz](https://github.com/Shishir435/ollama-client/releases/download/0.15.5/olc.tar.gz) | 106.2 KiB | `native/unknown` |
+| [olc.tar.gz.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.15.5/olc.tar.gz.sha256) | 77 B | `other` |
+| [olc.zip](https://github.com/Shishir435/ollama-client/releases/download/0.15.5/olc.zip) | 110.8 KiB | `other` |
+| [olc.zip.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.15.5/olc.zip.sha256) | 74 B | `other` |
+| [ollama-client-0.15.5-chrome.zip](https://github.com/Shishir435/ollama-client/releases/download/0.15.5/ollama-client-0.15.5-chrome.zip) | 22.6 MiB | `other` |
+| [ollama-client-0.15.5-firefox.zip](https://github.com/Shishir435/ollama-client/releases/download/0.15.5/ollama-client-0.15.5-firefox.zip) | 23.5 MiB | `other` |
+| [ollama-client-0.15.5-sources.zip](https://github.com/Shishir435/ollama-client/releases/download/0.15.5/ollama-client-0.15.5-sources.zip) | 4.1 MiB | `other` |
 
 ## Improve this data
 
@@ -80,4 +80,4 @@ Install metadata for ollama-client lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:21:20Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:59:01Z._
