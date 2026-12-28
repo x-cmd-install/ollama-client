@@ -14,15 +14,15 @@ x install ollama-client
 
 ## Code insight
 
-Total: **343,483** lines of code across **2035** files in the top 5 languages.
+Total: **349,007** lines of code across **2073** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 227,011 | 18,863 | 22,497 | 1510 |
-| Tsx | 62,767 | 2,282 | 4,767 | 429 |
-| Json | 36,104 | 0 | 0 | 65 |
+| TypeScript | 231,146 | 19,161 | 22,764 | 1539 |
+| Tsx | 63,637 | 2,321 | 4,817 | 435 |
+| Json | 36,325 | 0 | 0 | 66 |
 | Yaml | 12,930 | 10 | 3,538 | 5 |
-| JavaScript | 1,791 | 318 | 143 | 26 |
+| JavaScript | 2,089 | 343 | 160 | 28 |
 
 ## Source
 
@@ -33,7 +33,7 @@ Total: **343,483** lines of code across **2035** files in the top 5 languages.
 ## Release
 
 - **Latest**: `0.16.0` (2026-12-26)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-27
 - **Assets in release**: 11
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **343,483** lines of code across **2035** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 518 · **Open PRs**: 0 · **Closed issues**: 43 · **Open issues**: 2 · **Commits**: 1534
+- **Releases**: 71 · **Merged PRs**: 521 · **Open PRs**: 0 · **Closed issues**: 43 · **Open issues**: 2 · **Commits**: 1537
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 8 | 61 | 0 | 1 | 1 | 35 |
-| last60d | 2026-10-28 | 13 | 95 | 0 | 4 | 1 | 66 |
-| 90d | 2026-09-28 | 17 | 161 | 0 | 11 | 1 | 131 |
-| last180d | 2026-06-30 | 38 | 408 | 0 | 22 | 2 | 440 |
-| 360d | 2026-01-01 | 50 | 487 | 0 | 35 | 2 | 1052 |
-| last720d | 2025-01-06 | 71 | 518 | 0 | 43 | 2 | 1534 |
+| 30d | 2026-11-28 | 8 | 61 | 0 | 1 | 1 | 38 |
+| last60d | 2026-10-29 | 13 | 95 | 0 | 4 | 1 | 69 |
+| 90d | 2026-09-29 | 17 | 161 | 0 | 11 | 1 | 134 |
+| last180d | 2026-07-01 | 37 | 410 | 0 | 22 | 2 | 443 |
+| 360d | 2026-01-02 | 50 | 490 | 0 | 35 | 2 | 1055 |
+| last720d | 2025-01-07 | 71 | 521 | 0 | 43 | 2 | 1537 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for ollama-client lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:44:40Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:48:09Z._
