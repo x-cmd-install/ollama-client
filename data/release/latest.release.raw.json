@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 109342,
       "digest": "sha256:6f3ed55d16403f4c863eeaa9c2b583ebce2bfeb9a47ac3e3edcfe7575a0abf4f",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-26T13:54:31Z",
       "updated_at": "2026-12-26T13:54:31Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 77,
       "digest": "sha256:3c1962ab6a774af6ed2e31e8ab870ab5ee02283ffebd61e5ac5dfe23d8bde846",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-26T13:54:31Z",
       "updated_at": "2026-12-26T13:54:31Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.tar.gz.sha256"
