@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 109342,
       "digest": "sha256:6f3ed55d16403f4c863eeaa9c2b583ebce2bfeb9a47ac3e3edcfe7575a0abf4f",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-26T13:54:31Z",
       "updated_at": "2026-12-26T13:54:31Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 114067,
       "digest": "sha256:eee42667afbfcfb7cfff42c32601e1d9fff779aaaf8382e1f9ec5c795f352af9",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-26T13:54:32Z",
       "updated_at": "2026-12-26T13:54:32Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 23759789,
       "digest": "sha256:acabb8d3ed15f1895926e78f8619586e25622c445cee2fced6cf681bfa19c01a",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-26T13:54:31Z",
       "updated_at": "2026-12-26T13:54:45Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.16.0/ollama-client-0.16.0-chrome.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 24777113,
       "digest": "sha256:4ca367416e23840679cc9a8a31fe59896ac1a8d632a90a14ddadc4571a58325e",
-      "download_count": 5,
+      "download_count": 8,
       "created_at": "2026-12-26T13:54:31Z",
       "updated_at": "2026-12-26T13:54:46Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.16.0/ollama-client-0.16.0-firefox.zip"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 4504469,
       "digest": "sha256:3f7665b8d5f7ebf81b7cf70c1eaef37dab9082f088bb5820dd92631e805df6b2",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-26T13:54:31Z",
       "updated_at": "2026-12-26T13:54:32Z",
       "browser_download_url": "https://github.com/Shishir435/ollama-client/releases/download/0.16.0/ollama-client-0.16.0-sources.zip"
