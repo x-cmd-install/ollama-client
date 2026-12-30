@@ -14,15 +14,15 @@ x install ollama-client
 
 ## 代码洞察
 
-合计: **350,246** 行代码（覆盖前 5 种语言、共 **2083** 个文件）。
+合计: **350,045** 行代码（覆盖前 5 种语言、共 **2086** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 232,257 | 19,252 | 22,851 | 1549 |
-| Tsx | 63,756 | 2,327 | 4,824 | 435 |
-| Json | 36,334 | 0 | 0 | 66 |
-| Yaml | 12,930 | 10 | 3,538 | 5 |
-| JavaScript | 2,089 | 343 | 160 | 28 |
+| TypeScript | 232,332 | 19,283 | 22,811 | 1551 |
+| Tsx | 63,913 | 2,339 | 4,838 | 436 |
+| Json | 36,352 | 0 | 0 | 66 |
+| Yaml | 12,472 | 10 | 3,421 | 5 |
+| JavaScript | 2,096 | 343 | 160 | 28 |
 
 ## 源代码
 
@@ -32,8 +32,8 @@ x install ollama-client
 
 ## 发布
 
-- **最新版本**: `0.16.0` (2026-12-26)
-- **最近提交**: 2026-12-28
+- **最新版本**: `0.16.1` (2026-12-29)
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 11 个
 
 ## 流行度
@@ -42,34 +42,34 @@ x install ollama-client
 
 ## 累计统计
 
-- **发布数**: 71 · **已合并 PR**: 522 · **开放 PR**: 0 · **已关闭 issue**: 44 · **开放 issue**: 1 · **提交数**: 1538
+- **发布数**: 72 · **已合并 PR**: 525 · **开放 PR**: 0 · **已关闭 issue**: 44 · **开放 issue**: 1 · **提交数**: 1540
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 8 | 62 | 0 | 2 | 0 | 0 |
-| last60d | 2026-10-30 | 13 | 96 | 0 | 5 | 0 | 0 |
-| 90d | 2026-09-30 | 17 | 161 | 0 | 12 | 0 | 0 |
-| last180d | 2026-07-02 | 36 | 410 | 0 | 23 | 1 | 0 |
-| 360d | 2026-01-03 | 50 | 491 | 0 | 36 | 1 | 0 |
-| last720d | 2025-01-08 | 71 | 522 | 0 | 44 | 1 | 1538 |
+| 30d | 2026-11-30 | 9 | 64 | 0 | 2 | 0 | 41 |
+| last60d | 2026-10-31 | 14 | 99 | 0 | 5 | 0 | 72 |
+| 90d | 2026-10-01 | 18 | 164 | 0 | 11 | 0 | 137 |
+| last180d | 2026-07-03 | 36 | 411 | 0 | 23 | 1 | 446 |
+| 360d | 2026-01-04 | 51 | 494 | 0 | 36 | 1 | 1058 |
+| last720d | 2025-01-09 | 72 | 525 | 0 | 44 | 1 | 1540 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [olc.ps1](https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.ps1) | 2.8 KiB | `other` |
-| [olc.ps1.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.ps1.sha256) | 74 B | `other` |
-| [olc.sh](https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.sh) | 2.5 KiB | `other` |
-| [olc.sh.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.sh.sha256) | 73 B | `other` |
-| [olc.tar.gz](https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.tar.gz) | 106.8 KiB | `native/unknown` |
-| [olc.tar.gz.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.tar.gz.sha256) | 77 B | `other` |
-| [olc.zip](https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.zip) | 111.4 KiB | `other` |
-| [olc.zip.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.16.0/olc.zip.sha256) | 74 B | `other` |
-| [ollama-client-0.16.0-chrome.zip](https://github.com/Shishir435/ollama-client/releases/download/0.16.0/ollama-client-0.16.0-chrome.zip) | 22.7 MiB | `other` |
-| [ollama-client-0.16.0-firefox.zip](https://github.com/Shishir435/ollama-client/releases/download/0.16.0/ollama-client-0.16.0-firefox.zip) | 23.6 MiB | `other` |
-| [ollama-client-0.16.0-sources.zip](https://github.com/Shishir435/ollama-client/releases/download/0.16.0/ollama-client-0.16.0-sources.zip) | 4.3 MiB | `other` |
+| [olc.ps1](https://github.com/Shishir435/ollama-client/releases/download/0.16.1/olc.ps1) | 2.8 KiB | `other` |
+| [olc.ps1.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.16.1/olc.ps1.sha256) | 74 B | `other` |
+| [olc.sh](https://github.com/Shishir435/ollama-client/releases/download/0.16.1/olc.sh) | 2.5 KiB | `other` |
+| [olc.sh.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.16.1/olc.sh.sha256) | 73 B | `other` |
+| [olc.tar.gz](https://github.com/Shishir435/ollama-client/releases/download/0.16.1/olc.tar.gz) | 106.8 KiB | `native/unknown` |
+| [olc.tar.gz.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.16.1/olc.tar.gz.sha256) | 77 B | `other` |
+| [olc.zip](https://github.com/Shishir435/ollama-client/releases/download/0.16.1/olc.zip) | 111.4 KiB | `other` |
+| [olc.zip.sha256](https://github.com/Shishir435/ollama-client/releases/download/0.16.1/olc.zip.sha256) | 74 B | `other` |
+| [ollama-client-0.16.1-chrome.zip](https://github.com/Shishir435/ollama-client/releases/download/0.16.1/ollama-client-0.16.1-chrome.zip) | 22.7 MiB | `other` |
+| [ollama-client-0.16.1-firefox.zip](https://github.com/Shishir435/ollama-client/releases/download/0.16.1/ollama-client-0.16.1-firefox.zip) | 23.7 MiB | `other` |
+| [ollama-client-0.16.1-sources.zip](https://github.com/Shishir435/ollama-client/releases/download/0.16.1/ollama-client-0.16.1-sources.zip) | 4.4 MiB | `other` |
 
 ## 改进这些数据
 
@@ -80,4 +80,4 @@ ollama-client 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T08:17:49Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:30:18Z._
